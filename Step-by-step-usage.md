@@ -20,23 +20,23 @@ If you need to make the generation process more controlable or want to conduct s
 3. Generate a list of concepts for your topic and concept_type:
    ```python
    from text_generators import ConceptGenerator
-   cg = ConceptGenerator(model, tokenizer)
-   cg.generate_complete_list();
+   concept_generator = ConceptGenerator(model, tokenizer)
+   concept_generator.generate(save=True, rewrite=True);
    ```
    The list of concepts will be stored in `concepts\<concept_type>/<topic>.json`. You can edit it if you want.
    
 4. Generate prompts for each of your concepts:
     ```python
     from text_generators import PromptGenerator
-    pg = PromptGenerator(model, tokenizer)
-    prompts = pg.generate();
+    prompt_generator = PromptGenerator(model, tokenizer)
+    prompts = prompt_generator.generate(save=True, rewrite=True);
     ```
-   The list of concepts will be stored in `generated_prompts/<topic>/<oncept type> (topic).json`. You can also edit them.
+   The list of prompts will be stored in `generated_prompts/<topic>/<oncept type> (topic).json`. You can also edit them.
   
 5. Generate images for your prompts:
    ```python
    from image_generator import ImageGenerator
-   ig = ImageGenerator(pipe)
-   ig.generate_series();
+   image_generator = ImageGenerator(pipe)
+   image_generator.generate(save=True);
    ```
    You will find the images in `images/<topic>`.
