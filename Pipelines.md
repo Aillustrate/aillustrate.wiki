@@ -19,6 +19,7 @@ pipeline.run()
 
 
 In the command line interface parallel pipeline is set as default. Pass ```--mode='sequential'``` if you want to use sequential pipeline.
+Here is an example of a sequential pipeline to generate "Nature and ecology" exteriors:
 ```bash
 python main.py --topic='Nature and ecology' --concept_type='exterior' --mode='sequential'
 ```
