@@ -11,12 +11,34 @@ concept_name |helps LLM to understand which concepts to suggest                 
 design       |used in system prompt for image prompt generation, includes important aspects that must be described in the prompt| interior design description and style|
 example      |example of concepts                                                                                         | bank, customer service area, storage|
 shot_length  |shot length of the image to include in prompts                                                              |(long shot or medium shot)|
-extra_aspects|some extra aspects to include in prompts. should start with ', '                                            |, camera angle (eye-level), focal length (normal lens or long focus lens, = 24 mm or more), some details about the floor, furniture and objects inside the room|                     
+extra_aspects|some extra aspects to include in prompts. should start with ', '                                            |, camera angle (eye-level), focal length (normal lens or long focus lens, = 24 mm or more), some details about the floor, furniture and objects inside the room| 
+
+```json
+{
+  "Industry and Factories": {
+    "exterior": {
+      "prompt_prefix": "{concept} exterior",
+      "design": "exterior description, materials, industry type (food industry, metal manufacturing, textiles), materials, some details related to factory (e.g. smoke, pipes)",
+      "concept_name": "buildings or outdoor spaces",
+      "example": "metal factory, petrochemical plant, confectionery factory",
+      "shot_length": " (far away and long shot)",
+      "extra_aspects": "camera angle (bird's-eye view, high angle, eye-level, low angle), focal length (wide-angle lens, normal lens and long focus lens)"
+    }
+  }
+}
+```                    
 
 If these explainations do not seem clear, read the system prompts in `prompts/system_prompts` and see where these phrases are inserted to.
 
 # Specify the negative prompt
 The default negative prompt might work quite well, especially if you generate interiors, exteriors or items. However, you can also change it. Add the negative prompt for your topic and concept type to `prompts/neg_prompts.json`.
+```json
+{
+  "Home Interior and Lifestyle": {
+    "interior": "distorted perspective:2, wide-angle lens:1.6, text:1.5, unrealistic:2, deformed:2, curved:1.5, missing parts:1.5, skewed horizon, artefacts, deformed chairs, writing, typography, letters, sign, people, glass, wierd reflection, added components, asymmetrical, broken, cartoon, collapsed, flawed shape, improper proportion, incomplete, incorrect geometry, low quality, macabre, misaligned parts, mutated, surreal, underexposed, unrealistic"
+  }
+}
+```
 
 # Add LoRA
 LoRA stands for Low-rank adaptation. It is a kind of an "add-on" which alters the base model's generations. You can use it to make images on specific topics more realistic, varied and aestetically pleasing. Here is a guide how to add it to the current project:
