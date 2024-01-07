@@ -24,7 +24,7 @@ If you need to make the generation process more controlable or want to conduct s
    concept_generator = ConceptGenerator(model, tokenizer)
    concept_generator.generate(save=True, rewrite=True);
    ```
-   The list of concepts will be stored in `concepts\<concept_type>/<topic>.json`. You can edit it if you want.
+The list of concepts will be stored in `concepts\<concept_type>/<topic>.json`. You can edit it if you want.
 
 # Prompts
 4. Generate prompts for each of your concepts:
@@ -33,7 +33,7 @@ If you need to make the generation process more controlable or want to conduct s
     prompt_generator = PromptGenerator(model, tokenizer)
     prompts = prompt_generator.generate(save=True, rewrite=True);
     ```
-   The list of prompts will be stored in `generated_prompts/<topic>/<concept type> (topic).json`. You can also edit them.
+The list of prompts will be stored in `generated_prompts/<topic>/<concept type> (topic).json`. You can also edit them.
 
 5. (Optional) Check the generated prompts and regenerate if needed. 
    ```python
@@ -51,4 +51,4 @@ If you need to make the generation process more controlable or want to conduct s
    image_generator = ImageGenerator(pipe)
    image_generator.generate(save=True);
    ```
-   You will find the images in `images/<topic>`.
+You will find the images in `images/<topic>`.
