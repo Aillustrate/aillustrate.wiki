@@ -42,3 +42,5 @@ Or in Python:
    # start the generation process
    pipeline.run(topic, concept_type)
    ```
+
+Aso see the [notebook](https://github.com/Aillustrate/wonderslide-interior-generation/blob/main/example.ipynb) with examples.
