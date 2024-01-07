@@ -17,3 +17,36 @@ If these explainations do not seem clear, read the system prompts in `prompts/sy
 
 # Specify the negative prompt
 The default negative prompt might work quite well, especially if you generate interiors, exteriors or items. However, you can also change it. Add the negative prompt for your topic and concept type to `prompts/neg_prompts.json`.
+
+# Add LoRA
+LoRA stands for Low-rank adaptation. It is a kind of an "add-on" which alters the base model's generations. You can use it to make images on specific topics more realistic, varied and aestetically pleasing. Here is a guide how to add it to the current project:
+
+1. Find and download in `.safetensors` format any LoRA you like. We downloaded ours from [civitai](https://civitai.com/). Make sure it is compatible with your base model version (e.g. LoRA for SD XL is icnompatible with SD-1.5).
+2. Put it into the `lora` folder.
+3. Register it in the `config/loras.json`. It should be assigned for a certain topic and concept_type. 
+- Put paths to your LoRA (or LoRAs as you can use multiple at a time) to the `lora_paths` list.
+- Most LoRAs are called with specific trigger words, which you can usually find on their downloading page. Put these words into the `trigger_words` so that thaey will be added to every prompt during the generation. If the model authors didn't provide any trigger words, you can leave the list empty, LoRA will be applied anyway, while without trigger words it might be less powerfull.
+
+```json
+{
+  "Business and office": {
+    "interior": {
+      "lora_paths": [
+        "lora/arwcoworkingspace.safetensors"
+      ],
+      "trigger_words": [
+        "arwcoworkingspace"
+      ]
+    },
+    "exterior": {
+      "lora_paths": [
+        "lora/JZCG005-Realistic city photography 1.0.safetensors"
+      ],
+      "trigger_words": [
+        "jzcg005"
+      ]
+    }
+  }
+}
+```
+4. Make sure your LoRA was added to the model. You will get informed about it after the image pipeline is loaded.
