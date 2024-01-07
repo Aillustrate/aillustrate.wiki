@@ -33,10 +33,19 @@ If you need to make the generation process more controlable or want to conduct s
     prompt_generator = PromptGenerator(model, tokenizer)
     prompts = prompt_generator.generate(save=True, rewrite=True);
     ```
-   The list of prompts will be stored in `generated_prompts/<topic>/<oncept type> (topic).json`. You can also edit them.
+   The list of prompts will be stored in `generated_prompts/<topic>/<concept type> (topic).json`. You can also edit them.
+
+5. (Optional) Check the generated prompts and regenerate if needed. 
+   ```python
+   from post_processor import PromptProcessor
+   prompt_processor = PromptProcessor(prompt_generator=prompt_generator)
+   prompts_to_regenerate, prompts = prompt_processor.process(save=True, auto_regenerate=True)
+   print(prompts_to_regenerate) # {'too short': [], 'has intro': []}
+   ```
+  `PromptProcessor` finds and regenerates prompts that are **too short** (less than 5 words by default, but the miniumum length can be adjusted) or start with **intro phrases from the LLM** like `Here is your prompt`. The regenerated prompts will replace the old ones in the `generated_prompts/<topic>/<concept type> (topic).json`. If no such prompts were found or all of them were successfully regenerated, `prompts_to_regenerate` will be empty.
 
 # Images  
-5. Generate images for your prompts:
+6. Generate images for your prompts:
    ```python
    from image_generator import ImageGenerator
    image_generator = ImageGenerator(pipe)
