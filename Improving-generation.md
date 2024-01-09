@@ -1,9 +1,9 @@
 What can be done to make images more detailed, realistic and relevant to the topic?
 
-# Specify concept config
-Concept config are pharses which are inserted into the system prompt for the LLM used to generate concept lists and prompts for images. Unless you provide it, the default prompt is used, and it might be not specific enough. So adding your concept config to `prompts/concept_config.json` might improve the generation.
+# Specify prompt config
+Prompt config are pharses which are inserted into the system prompt for the LLM used to generate concept lists and prompts for images. Unless you provide it, the default prompt is used, and it might be not specific enough. So adding your prompt config to `prompts/concept_config.json` might improve the generation.
 
-Concept config contain the following parameters
+Prompt config contain the following parameters
 |parameter   |meaning                                                                                                     |example           |
 |------------|------------------------------------------------------------------------------------------------------------|------------------|
 prompt_prefix|used in the prompt for image generation to specify the subject of the image. followed by : in the prompt    |{concept} interior|
