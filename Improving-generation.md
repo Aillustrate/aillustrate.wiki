@@ -39,6 +39,17 @@ The default negative prompt might work quite well, especially if you generate in
   }
 }
 ```
+# Use other model for image generation. 
+By default `runwayml/stable-diffusion-v1-5` model is used but you can use a model which is more specific for your domain.
+For example, in this project we used [architectureExterior_v110](https://civitai.com/models/135770/architectureexteriorsdlifechiasedammev110) based on StableDiffusion 1.5.   
+You can use another model from [civitai](https://civitai.com/) using `load_model.sh` script. Just provide its id and name.    
+You can also use models from [huggingface](https://huggingface.co/) (in that case you don't need to download them).
+
+  ```bash
+  load_model.sh 149716 architectureExterior_v110
+  ```
+Don't forget to put your model's name in the `config/image_generation_config.json`, e.g. (`"model_name": "architectureExterior_v110"`).
+
 
 # Add LoRA
 LoRA stands for Low-rank adaptation. It is a kind of an "add-on" which alters the base model's generations. You can use it to make images on specific topics more realistic, varied and aestetically pleasing. Here is a guide how to add it to the current project:
