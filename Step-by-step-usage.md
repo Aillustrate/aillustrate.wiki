@@ -3,7 +3,7 @@ If you need to make the generation process more controlable or want to conduct s
 # Preparations
 1. Set your topic and concept type:
    ```python
-   from image_generation_pipeline.utils import update_config
+   from aillustrate.utils import update_config
    topic = [your topic] #e.g. Innovations and technologies
    concept_type = [concept_type] #e.g. interior
    update_config(topic, concept_type)
@@ -11,8 +11,8 @@ If you need to make the generation process more controlable or want to conduct s
 
 2. Load the models:
    ```python
-   from image_generation_pipeline.text_generators import get_llm
-   from image_generation_pipeline.image_generator import get_pipe
+   from aillustrate.text_generators import get_llm
+   from aillustrate.image_generator import get_pipe
    model, tokenizer = get_llm()
    pipe = get_pipe()
    ```
@@ -20,7 +20,7 @@ If you need to make the generation process more controlable or want to conduct s
 # Concepts   
 3. Generate a list of concepts for your topic and concept_type:
    ```python
-   from image_generation_pipeline.text_generators import ConceptGenerator
+   from aillustrate.text_generators import ConceptGenerator
    concept_generator = ConceptGenerator(model, tokenizer)
    concept_generator.generate(save=True, rewrite=True);
    ```
@@ -29,7 +29,7 @@ The list of concepts will be stored in `concepts\<concept_type>/<topic>.json`. Y
 # Prompts
 4. Generate prompts for each of your concepts:
     ```python
-    from image_generation_pipeline.text_generators import PromptGenerator
+    from aillustrate.text_generators import PromptGenerator
     prompt_generator = PromptGenerator(model, tokenizer)
     prompts = prompt_generator.generate(save=True, rewrite=True);
     ```
@@ -37,7 +37,7 @@ The list of prompts will be stored in `generated_prompts/<topic>/<concept type> 
 
 5. (Optional) Check the generated prompts and regenerate if needed. 
    ```python
-   from image_generation_pipeline.post_processor import PromptProcessor
+   from aillustrate.post_processor import PromptProcessor
    prompt_processor = PromptProcessor(prompt_generator=prompt_generator)
    prompts_to_regenerate, prompts = prompt_processor.process(save=True, auto_regenerate=True)
    print(prompts_to_regenerate) # {'too short': [], 'has intro': []}
@@ -47,7 +47,7 @@ The list of prompts will be stored in `generated_prompts/<topic>/<concept type> 
 # Images  
 6. Generate images for your prompts:
    ```python
-   from image_generation_pipeline.image_generator import ImageGenerator
+   from aillustrate.image_generator import ImageGenerator
    image_generator = ImageGenerator(pipe)
    image_generator.generate(save=True);
    ```
