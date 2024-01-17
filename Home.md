@@ -28,7 +28,7 @@ Or in Python:
    concept_type = [concept_type] #e.g. interior
 
    # initialize the pipeline
-   from main import ParllelPipeline
+   from image_generation_pipeline.pipelines import ParllelPipeline
    pipeline = ParllelPipeline(topic, concept_type)
 
    # start the generation process
