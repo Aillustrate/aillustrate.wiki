@@ -4,7 +4,7 @@ Gnerates a list of concepts, then generates a prompt for each concept and image 
 It is recommended if you are impatient to see the resulting images.
 
 ```python
-from main import ParllelPipeline
+from image_generation_pipeline.pipelines import ParllelPipeline
 pipeline = ParllelPipeline(topic, concept_type)
 pipeline.run()
 ```
@@ -14,7 +14,7 @@ Generates a list of concepts, then prompts for all concepts and only after that 
 It is recommended if you need to revise the inermediate results.
 
 ```python
-from main import SequentialPipeline
+from image_generation_pipeline.pipelines import SequentialPipeline
 pipeline = SequentialPipeline(topic, concept_type)
 pipeline.run()
 ```
