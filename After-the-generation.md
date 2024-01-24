@@ -14,8 +14,8 @@ In this [notebook](https://github.com/Aillustrate/wonderslide-interior-generatio
 # Deleting similar images
 Sometimes the generated images are quite similar (see the example).
 
-![image](https://github.com/Aillustrate/wonderslide-interior-generation/assets/78635473/e71eacbc-f612-4027-a7b0-6bd9bbc0f0b9)
-![image](https://github.com/Aillustrate/wonderslide-interior-generation/assets/78635473/d8b34a7b-f4e7-426b-a31a-ce760679e9e7)
+<img src= 'https://github.com/Aillustrate/wonderslide-interior-generation/assets/78635473/e71eacbc-f612-4027-a7b0-6bd9bbc0f0b9' width='500px'>
+<img src= 'https://github.com/Aillustrate/wonderslide-interior-generation/assets/78635473/d8b34a7b-f4e7-426b-a31a-ce760679e9e7' width='500px'>
 
 
 You can use `image_finder.py` to find and delete them.
