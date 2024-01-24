@@ -35,4 +35,4 @@ Or in Python:
    pipeline.run(topic, concept_type)
    ```
 
-Aso see the [notebook](https://github.com/Aillustrate/wonderslide-interior-generation/blob/main/example.ipynb) with examples.
+Aso see the [notebook](https://github.com/Aillustrate/wonderslide-interior-generation/blob/main/notebooks/example.ipynb) with examples.
