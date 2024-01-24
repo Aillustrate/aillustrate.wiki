@@ -12,7 +12,13 @@ The resulting earchive will be saved in the `result` path.
 In this [notebook](https://github.com/Aillustrate/wonderslide-interior-generation/blob/main/notebooks/image_validation.ipynb) you can find a simple interface which enables you to look at the generated images and delete bad ones.
 
 # Deleting similar images
-Sometimes the generated images are quite similar. You can use `image_finder.py` to find and delete them.
+Sometimes the generated images are quite similar (see the example).
+
+![image](https://github.com/Aillustrate/wonderslide-interior-generation/assets/78635473/e71eacbc-f612-4027-a7b0-6bd9bbc0f0b9)
+![image](https://github.com/Aillustrate/wonderslide-interior-generation/assets/78635473/d8b34a7b-f4e7-426b-a31a-ce760679e9e7)
+
+
+You can use `image_finder.py` to find and delete them.
 
 ```bash
 python3 image_finder.py ./images/Business\ and\ office/exterior/
