@@ -6,7 +6,7 @@ By **concept** we mean what the images depict. We considered 3 types of concepts
 
 1. Clone the repo.
   ```bash
-   git clone https://github.com/Aillustrate/wonderslide-interior-generation
+   git clone https://github.com/Aillustrate/aillustrate
    ```
 
 2. Install requirements. 
@@ -35,4 +35,4 @@ Or in Python:
    pipeline.run(topic, concept_type)
    ```
 
-Aso see the [notebook](https://github.com/Aillustrate/wonderslide-interior-generation/blob/main/notebooks/example.ipynb) with examples.
+Aso see the [notebook](https://github.com/Aillustrate/aillustrate/blob/main/notebooks/example.ipynb) with examples.
