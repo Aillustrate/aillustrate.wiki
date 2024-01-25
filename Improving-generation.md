@@ -6,7 +6,7 @@ Prompt config are pharses which are inserted into the system prompt for the LLM 
 Prompt config contain the following parameters
 |parameter   |meaning                                                                                                     |example           |
 |------------|------------------------------------------------------------------------------------------------------------|------------------|
-prompt_prefix|used in the prompt for image generation to specify the subject of the image. followed by : in the prompt    |{concept} interior|
+prompt_prefix|used in the prompt for image generation to specify the subject of the image. followed by ':' in the prompt    |{concept} interior|
 concept_name |helps LLM to understand which concepts to suggest                                                           |rooms and offices |
 design       |used in system prompt for image prompt generation, includes important aspects that must be described in the prompt| interior design description and style|
 example      |example of concepts                                                                                         | bank, customer service area, storage|
