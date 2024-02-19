@@ -1,6 +1,12 @@
-This tool allows to generate images for various topics and concepts.  
-By **topic** we mean the general domain to which images are related *(e.g. Innovations and technologies, Home Interior and Lifestyle, Nature and ecology)*  
-By **concept** we mean what the images depict. We considered 3 types of concepts: *interiors, exteriors and items*, but this list can be broadened.
+<table>
+   <tr>
+<td> <img src='https://github.com/Aillustrate/aillustrate/assets/78635473/9303be7e-a2d1-4d6a-a9d2-ca46a26364ab' width='1000px'> </td>
+<td> This tool allows to generate images for various topics and concepts.<br>
+By **topic** we mean the general domain to which images are related *(e.g. Innovations and technologies, Home Interior and Lifestyle, Nature and ecology)* <br>
+By **concept** we mean what the images depict. We considered 3 types of concepts: *interiors, exteriors and items*, but this list can be broadened. </td>
+</tr>
+</table>
+
 
 ## Installation
 
